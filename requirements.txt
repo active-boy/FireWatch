@@ -1,0 +1,36 @@
+# requirements.txt
+# 基础依赖
+torch>=1.13.0
+torchvision>=0.14.0
+torchaudio>=0.13.0
+
+# 计算机视觉
+opencv-python>=4.6.0
+pillow>=9.0.0
+ultralytics>=8.0.0
+
+# 数据处理
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+
+# 可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.13.0
+
+# 开发工具
+jupyter>=1.0.0
+notebook>=6.5.0
+ipywidgets>=8.0.0
+ipykernel>=6.0.0
+
+# 其他工具
+tqdm>=4.65.0
+pyyaml>=6.0
+py-cpuinfo>=9.0.0
+thop>=0.1.1
+
+# 可选：GPU加速（如果有NVIDIA GPU）
+# torch torchvision torchaudio 的CUDA版本需要根据具体情况安装
